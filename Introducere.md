@@ -1,0 +1,1 @@
+Acest proiect verifica daca un cuvant apartine sau nu unei gramatici regulate date.
